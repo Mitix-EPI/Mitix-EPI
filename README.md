@@ -3,7 +3,6 @@
 <p align="left">
 <a href="https://www.linkedin.com/in/juan-alexandre" target="_blank"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://github.com/Mitix-EPI" target="_blank"><img src="https://img.shields.io/badge/github-%23000000.svg?&style=for-the-badge&logo=github&logoColor=white"/></a>
- <a href="https://discordapp.com/users/501067187793166365" target="_blank"><img src="https://img.shields.io/badge/discord-%239433FF.svg?&style=for-the-badge&logo=discord&logoColor=white"/></a>
   
 ### About me
 
